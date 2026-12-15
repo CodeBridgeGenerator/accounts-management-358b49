@@ -1,0 +1,30 @@
+[
+    {
+        "code": "1000",
+        "name": "Cash at bank",
+        "accountType": "Asset",
+        "description": "Operating bank account",
+        "active": true
+    },
+    {
+        "code": "1100",
+        "name": "Accounts receivable",
+        "accountType": "Asset",
+        "description": "Money owed by customers",
+        "active": true
+    },
+    {
+        "code": "4000",
+        "name": "Sales income",
+        "accountType": "Income",
+        "description": "Product and service sales",
+        "active": true
+    },
+    {
+        "code": "5000",
+        "name": "Cost of sales",
+        "accountType": "Expense",
+        "description": "Direct costs",
+        "active": true
+    }
+]
